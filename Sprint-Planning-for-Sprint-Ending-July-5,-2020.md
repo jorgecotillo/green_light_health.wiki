@@ -21,7 +21,7 @@ The highest priority user story was explored by the team to better understand th
                 * Narek
                 * Nicholas
 
-Sprint Planning Outputs:
+* Sprint Planning Outputs:
     * Sprint Goal:
         * We will deliver 5 story points of work this sprint.
         * We will complete the following user story:
