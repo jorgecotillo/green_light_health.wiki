@@ -7,3 +7,14 @@ The following user stories were explored by the team to better understand the pr
             * https://drive.google.com/file/d/1V__jEX5djI7lvlRWzaBehd_C8M-bnaGE/view?usp=sharing
     * Team Member Task Breakdown:
         * Detailed task breakdowns of this user story can be found here: https://github.com/jorgecotillo/green_light_health/projects/2
+        * General task breakdowns:
+            * Infrastructure
+                * Jorge
+                * Nicholas
+            * Front-End
+                * Brendan
+                * Sam
+                * Thomas
+            * E2E Testing
+                * Narek
+                * Nicholas
