@@ -1,3 +1,3 @@
 The following user stories were explored by the team to better understand the problem domain. The methodology used was BDD example mapping:
-* User Story: https://github.com/jorgecotillo/green_light_health/issues/30
+1. User Story: https://github.com/jorgecotillo/green_light_health/issues/30
 * * BDD Example Map: https://examplemapping.cucumber.io/examplemaps/4ea25435-4699-4571-8795-e1219e061d27?username=NicholasWeber
