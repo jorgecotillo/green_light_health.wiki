@@ -8,8 +8,7 @@ The highest priority user story was explored by the team to better understand th
     * Here are some screenshots of the BDD example mapping in action:
         * https://drive.google.com/file/d/1nwyuhefW0Xp6b0PuSG3tayiJYZ8l7Mnd/view?usp=sharing
         * https://drive.google.com/file/d/1ChXQlv6BNXKj5cVYQuH5I6AwRO1N1f7H/view?usp=sharing
-    * Here are the task breakdowns based on our team's shared understanding of the user story:
-        * Detailed task breakdowns of this user story can be found here: https://github.com/jorgecotillo/green_light_health/projects/2
+    * Here are the general task breakdowns based on our team's shared understanding of the user story:
         * General task breakdowns:
             * Infrastructure
                 * Jorge
@@ -21,3 +20,10 @@ The highest priority user story was explored by the team to better understand th
             * E2E Testing
                 * Narek
                 * Nicholas
+
+Sprint Planning Outputs:
+    * Sprint Goal:
+        * We will deliver 5 story points of work this sprint.
+        * We will complete the following user story:
+            * https://github.com/jorgecotillo/green_light_health/issues/30
+    * Sprint Backlog: https://github.com/jorgecotillo/green_light_health/projects/2
