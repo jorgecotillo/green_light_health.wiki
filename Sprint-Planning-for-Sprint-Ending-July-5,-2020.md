@@ -1,4 +1,7 @@
+This sprint planning occurred on July 1, 2020 from 6PM PST until 8 PM PST (2 hour duration)
+
 The highest priority user story was explored by the team to better understand the problem domain and clarify the acceptance criteria. The methodology used was BDD example mapping. The team committed to delivering the following user story for this sprint:
+
 1. User Story: https://github.com/jorgecotillo/green_light_health/issues/30
     * Here the finalized screenshot of the BDD example map:
         * https://drive.google.com/file/d/1V__jEX5djI7lvlRWzaBehd_C8M-bnaGE/view?usp=sharing
