@@ -63,6 +63,7 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 
 > There is evidence that you are building your product test-first. (Fall semester only: There is at least 1 BDD / A-TDD test in your test suite, and it passes - 1 point.) There are at least 10 unit tests in your test suite, and they all pass.
 #### TODO: BDD Test, Unit Tests in repo, build as evidence
+- [BDD Worksheet](https://docs.google.com/spreadsheets/d/12cLaCK6qxtOxFh0cGxtnu5zZN5Wb8GQQmQCN16s7OiY/edit#gid=0)
 
 > Your team conducts a Sprint Review.
 #### TODO: Screenshot of Sprint Review meeting
