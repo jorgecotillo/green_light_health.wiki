@@ -55,6 +55,13 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 	- Last 24 Hours
 	- Next 24 Hours
 	- Impediments
+
+#### Scrum Notes #2
+- Narek
+	- Last 24 Hours: set up rubric in wiki ; added images and screenshots to github
+	- Next 24 Hours: out on account of holiday
+	- Impediments: none
+
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
 #### TODO: Sprint backlog task board and burndown (mid-sprint)
 
