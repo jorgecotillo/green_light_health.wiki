@@ -32,9 +32,9 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 > Do you see any impediment that prevents me or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan? 
 #### TODO Scrum Notes #1:
 - Brendan
-	- Last 24 Hours
-	- Next 24 Hours
-	- Impediments
+	- Last 24 Hours: created sprint burn down, started setting up dev environment for front end work
+	- Next 24 Hours: keep setting up dev environment for front end development and meet with sam and tom to start rolling out changes
+	- Impediments: none
 - Jorge
 	- Last 24 Hours
 	- Next 24 Hours
