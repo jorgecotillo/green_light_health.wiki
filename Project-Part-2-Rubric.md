@@ -66,6 +66,10 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 	- Next 24 Hours:
             - revise the sprint backlogs to more clearly articulate which tasks are associated with which user stories
             - continuing with acceptance test tasks for the first story
+- Brendan
+	- Last 24 Hours: Got development environment up and running locally, completed health declarations and accept/decline buttons
+	- Next 24 Hours: Transition burndown chart over to google docs, update readme with new links and images, start UI unit testing, cosmetic updates to ui
+	- Impediments: none
 
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
 #### TODO: Sprint backlog task board and burndown (mid-sprint)
