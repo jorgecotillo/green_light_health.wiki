@@ -56,9 +56,9 @@ https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgG
 	- Next 24 Hours: I will be continuing with acceptance test tasks. I will get product backlog and user story feedback from course teaching staff. I will continue product and sprint backlog grooming to meet course requirements. I will continue working on acceptance testing and will be pair-programming with Jorge for the CI/CD infrastructure.
 	- Impediments: none
 - Sam
-	- Last 24 Hours
-	- Next 24 Hours
-	- Impediments
+	- Last 24 Hours: Participate in Sprint Planning, start setting up dev environments, BDD rule/examples exercise
+	- Next 24 Hours: Finish setting up dev environments, scrum standup, BDD rule/examples exercise
+	- Impediments: None
 
 #### July 3, 2020 Scrum Notes
 - Narek
@@ -74,6 +74,10 @@ https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgG
 	- Last 24 Hours: Got development environment up and running locally, completed health declarations and accept/decline buttons
 	- Next 24 Hours: Transition burndown chart over to google docs, update readme with new links and images, start UI unit testing, cosmetic updates to ui
 	- Impediments: none
+- Sam
+	- Last 24 Hours: Setup dev environment, scrum standup, BDD rule/examples exercise, mob/pair program 1st user story
+	- Next 24 Hours: mob/pair program UI - 1st user story 
+	- Impediments: None
 
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
 #### TODO: Sprint backlog task board and burndown (mid-sprint)
