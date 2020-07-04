@@ -48,8 +48,7 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 	- Next 24 Hours: continue rubric-ing for project part 2; look into simple backend server
 	- Impediments: none
 - Nicholas
-	- Last 24 Hours:
-            - updating the product and sprint backlogs as per BDD example mapping action items
+	- Last 24 Hours: prepping user stories and examples for upcoming BDD, updating the product and sprint backlogs as per last BDD example mapping action items, re-writing user story opening sentences based on course teaching staff feedback of Project Part 1
             - research for acceptance testing with MS Test framework
 	- Next 24 Hours:
             - continuing with acceptance test tasks for the first story
