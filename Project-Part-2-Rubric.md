@@ -86,8 +86,8 @@ https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgG
 	- Impediments: None   
 - Nicholas
 	- Last 24 Hours: pair and mob programming for CI/CD tasks, research for SSL/custom domain, product and sprint backlog grooming and format refinement, pair and mob programming for UI development, UI unit tests, and UI acceptance tests.
-	- Next 24 Hours: pair and mob programming for UI devlopment/testing, product backlog improvements
-	- Impediments: Not all of development team is available. Documentation process inhibits progress towards product goals.
+	- Next 24 Hours: pair and mob programming for UI development/testing, product backlog improvements
+	- Impediments: It's difficult to find time periods for pair programming where everyone from the development team's schedule overlaps.
 - Sam
 	- Last 24 Hours: researching CSS/HTML, pair and mob programming for UI development, UI unit tests, and UI acceptance tests.
 	- Next 24 Hours: Update styling of UI pages, work on next user story.
