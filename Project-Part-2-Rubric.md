@@ -19,10 +19,12 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 #### TODO: Link to sprint backlog
 
 > Your sprint backlog, including both stories and tasks, is represented in a kanban board. The kanban board, or a URL of the kanban board, is documented in your README. Richard can view the kanban board.
-#### TODO: Link to sprint backlog
+Link to sprint backlog
+
+https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgGTjE/edit#gid=1432140175
 
 > You have a sprint burndown chart. On the x-axis, you display time markers in units of 1 day. On the y-axis, you display story points remaining to get done. There is a linear curve descending from left to right; the leftmost point of the curve is number of story points in your sprint at sprint day 1; the rightmost point is 0 story points remaining on the last day of the sprint. The burndown chart, or the URL of the burndown chart, is document in your README. Richard can view the burndown chart.
-https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgGTjE/edit#gid=1432140175
+
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. 
 #### TODO: Screenshot evidence of Daily Scrum from Sprint 1
