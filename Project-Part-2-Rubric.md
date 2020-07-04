@@ -80,6 +80,10 @@ https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgG
 	- Impediments: None
 
 #### July 4, 2020 Scrum Notes
+- Jorge
+        - Last 24 hours: pair programming to setup the UI test without much success, stood up CI/CD infra, stood up the different web site slots (testing, staging and production)
+        - Next 24 hours: finalize UI test infrastructure, pair & mob programming to add additional tests.
+        - Impediments: None 
 - Nicholas
 	- Last 24 Hours: pair and mob programming for CI/CD tasks, research for SSL/custom domain, product and sprint backlog grooming and format refinement, pair and mob programming for UI development, UI unit tests, and UI acceptance tests.
 	- Next 24 Hours: pair and mob programming for UI devlopment/testing, product backlog improvements
