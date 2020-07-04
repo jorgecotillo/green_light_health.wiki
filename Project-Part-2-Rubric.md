@@ -39,7 +39,7 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 	- Last 24 Hours
 	- Next 24 Hours
 	- Impediments
-- Michael
+- Thomas
 	- Last 24 Hours
 	- Next 24 Hours
 	- Impediments
