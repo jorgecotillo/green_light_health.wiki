@@ -48,9 +48,13 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 	- Next 24 Hours: continue rubric-ing for project part 2; look into simple backend server
 	- Impediments: none
 - Nicholas
-	- Last 24 Hours
-	- Next 24 Hours
-	- Impediments
+	- Last 24 Hours:
+            - updating the product and sprint backlogs as per BDD example mapping action items
+            - research for acceptance testing with MS Test framework
+	- Next 24 Hours:
+            - continuing with acceptance test tasks for the first story
+            - get product backlog and user story feedback from course teaching staff
+	- Impediments: none
 - Sam
 	- Last 24 Hours
 	- Next 24 Hours
@@ -61,6 +65,14 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 	- Last 24 Hours: set up rubric in wiki ; added images and screenshots to github
 	- Next 24 Hours: out on account of holiday
 	- Impediments: none
+- Nicholas
+	- Last 24 Hours:
+            - backlog grooming after second round of BDD mapping
+            - Met with Richard to gather feedback on product backlog refinements, improved user stories, and sprint backlog format updates.
+            - pair programming for CI/CD pipelines and infrastructure with Jorge
+	- Next 24 Hours:
+            - revise the sprint backlogs to more clearly articulate which tasks are associated with which user stories
+            - continuing with acceptance test tasks for the first story
 
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
 #### TODO: Sprint backlog task board and burndown (mid-sprint)
