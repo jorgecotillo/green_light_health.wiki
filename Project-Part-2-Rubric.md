@@ -49,7 +49,7 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 	- Impediments: none
 - Nicholas
 	- Last 24 Hours: I have been re-writing user story opening sentences based on course teaching staff feedback of Project Part 1 and prepping high-priority user stories for upcoming BDD example mapping sessions. I am still updating the product and sprint backlogs as per last BDD example mapping action items where we split some of the larger user stories down and refined the acceptance criteria. I have been working on a system to clearly depict user stories and tasks within the backlog where each user story's tasks are clear. I am studying the .NET Core front-end to refresh my memory on Razor front-end as part of the acceptance tests tasks.
-	- Next 24 Hours: I will be continuing with acceptance test tasks. I will get product backlog and user story feedback from course teaching staff. I will continue product and sprint backlog grooming to meet course requirements.
+	- Next 24 Hours: I will be continuing with acceptance test tasks. I will get product backlog and user story feedback from course teaching staff. I will continue product and sprint backlog grooming to meet course requirements. I will continue working on acceptance testing and will be pair-programming with Jorge for the CI/CD infrastructure.
 	- Impediments: none
 - Sam
 	- Last 24 Hours
@@ -62,10 +62,7 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 	- Next 24 Hours: out on account of holiday
 	- Impediments: none
 - Nicholas
-	- Last 24 Hours:
-            - backlog grooming after second round of BDD mapping
-            - Met with Richard to gather feedback on product backlog refinements, improved user stories, and sprint backlog format updates.
-            - pair programming for CI/CD pipelines and infrastructure with Jorge
+	- Last 24 Hours: I am grooming the product backlog after second round of BDD mapping to address user story splits, re-estimates, and questions posed during the session which have become future backlog items. I met with Richard to gather feedback on product backlog refinements, improved user stories, and sprint backlog format updates. I have been pair programming for CI/CD pipelines and infrastructure with Jorge.
 	- Next 24 Hours:
             - revise the sprint backlogs to more clearly articulate which tasks are associated with which user stories
             - continuing with acceptance test tasks for the first story
