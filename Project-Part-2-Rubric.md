@@ -30,7 +30,7 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 > What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities.
 > What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities. 
 > Do you see any impediment that prevents me or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan? 
-#### TODO Scrum Notes #1:
+#### July 2, 2020 Scrum Notes:
 - Brendan
 	- Last 24 Hours: created sprint burn down, started setting up dev environment for front end work
 	- Next 24 Hours: keep setting up dev environment for front end development and meet with sam and tom to start rolling out changes
@@ -60,7 +60,7 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 	- Next 24 Hours
 	- Impediments
 
-#### Scrum Notes #2
+#### July 3, 2020 Scrum Notes
 - Narek
 	- Last 24 Hours: set up rubric in wiki ; added images and screenshots to github
 	- Next 24 Hours: out on account of holiday
