@@ -6,5 +6,5 @@ Once the issue is created and well-named with a description, there are 3 require
 
 2. Apply the label named "Task". (this label will already exist)
 
-3. Associate the issue to a sprint backlog project by selecting the project gear wheel on the right-hand side, clicking the repository tab, and selecting the project for the most recent sprint.
+3. Associate the issue to a sprint backlog project by selecting the project gear wheel on the right-hand side, clicking the repository tab, and selecting the project for the most recent sprint. (it will be named "Sprint Backlog for Sprint Ending...")
 
