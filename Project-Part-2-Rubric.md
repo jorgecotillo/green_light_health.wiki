@@ -89,6 +89,13 @@ https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgG
 	- Next 24 Hours: pair and mob programming for UI devlopment/testing, product backlog improvements
 	- Impediments: Not all of development team is available. Documentation process inhibits progress towards product goals.
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
+
+
+- Sam
+	- Last 24 Hours: researching CSS/HTML, pair and mob programming for UI development, UI unit tests, and UI acceptance tests.
+	- Next 24 Hours: Update styling of UI pages, work on next user story.
+	- Impediments: Unfamiliarity with C# and infrastructure. 
+
 #### TODO: Sprint backlog task board and burndown (mid-sprint)
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your README.
