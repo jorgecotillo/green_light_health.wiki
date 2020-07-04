@@ -79,6 +79,11 @@ https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgG
 	- Next 24 Hours: mob/pair program UI - 1st user story 
 	- Impediments: None
 
+#### July 4, 2020 Scrum Notes
+- Nicholas
+	- Last 24 Hours: pair and mob programming for CI/CD tasks, research for SSL/custom domain, product and sprint backlog grooming and format refinement, pair and mob programming for UI development, UI unit tests, and UI acceptance tests.
+	- Next 24 Hours: pair and mob programming for UI devlopment/testing, product backlog improvements
+	- Impediments: Not all of development team is available. Documentation process inhibits progress towards product goals.
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
 #### TODO: Sprint backlog task board and burndown (mid-sprint)
 
