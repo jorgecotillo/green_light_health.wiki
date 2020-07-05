@@ -92,6 +92,10 @@ https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgG
 	- Last 24 Hours: researching CSS/HTML, pair and mob programming for UI development, UI unit tests, and UI acceptance tests.
 	- Next 24 Hours: Update styling of UI pages, work on next user story.
 	- Impediments: Unfamiliarity with C# and infrastructure. 
+- Brendan
+	- Last 24 Hours: Paired and mobbed with the squad for UI development and transition ui into bootstrap, switched the sprint burndown chart over to google docs
+	- Next 24 Hours: Finish off remaining UI stories and meet with the team for Sprint Review and Retro
+	- Impediments: none
 
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
 
