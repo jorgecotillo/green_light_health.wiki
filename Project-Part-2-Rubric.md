@@ -23,7 +23,9 @@ Early on in the formation of our team we decided that each member would be a dev
 
 > All of the stories in your sprint backlog have size less than half your forecast velocity. If you noticed PBIs that are too large to get done in a sprint, you refined them by splitting them into smaller stories and estimating the smaller stories.
 
-All of the stories in our sprint backlog were less than half the size of our forecast velocity (13 points), with the "largest" being 3 points. We managed our stories, tasks and Kanban board using Github Projects.
+The team used BDD example mapping to better understand the user stories. During this, the stories were broken down to smaller stories because the team felt them too large. As a result, all of the stories in our sprint backlog were less than half the size of our forecast velocity (13 points), with the "largest" being 3 points. We managed our stories, tasks and Kanban board using Github Projects. Here are screenshots during the BDD example mapping exercises for some of the original user stories:
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-3.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-2-2020/bdd-example-mapping/2020-07-02%2018_01_08-.png
 
 Each story item in the project board is marked with three GitHub labels to work around some of GitHub's project board limitations we encountered. The points for each story can be summed to calculate the total amount of points the development team pulled into the sprint. The labels used are as follows:
 * The name of the user story.
