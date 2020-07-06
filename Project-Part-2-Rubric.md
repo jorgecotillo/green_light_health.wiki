@@ -15,6 +15,8 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 #### Screenshot of Sprint 1 Backlog
 https://github.com/jorgecotillo/green_light_health/projects/1
 
+Early on in the formation of our team we decided that each member would be a developer, therefore we participated in this activity as a group see picture here:
+
 > All of the stories in your sprint backlog have size less than half your forecast velocity. If you noticed PBIs that are too large to get done in a sprint, you refined them by splitting them into smaller stories and estimating the smaller stories.
 #### TODO (Nicholas): Need more stories?
 
