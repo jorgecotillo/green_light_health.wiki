@@ -26,10 +26,10 @@ All of the stories in our sprint backlog were less that half the size of our for
 * And "X story points" to show how many story points the team estimated it as.
 
 These three items show the estimate for each user story and can be summed to see the total amount of user stories and points the development team pulled into the sprint:
-https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/2020-07-05%2017_30_16%20-%20Sprint%20Backlog%201.png
-https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/2020-07-05%2017_32_31%20-%20Sprint%20Backlog%202.png
-https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/2020-07-05%2017_32_56%20-%20Sprint%20Backlog%203.png
-https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/2020-07-05%2017_35_37%20-%20Sprint%20Backlog%204.png
+* https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/2020-07-05%2017_30_16%20-%20Sprint%20Backlog%201.png
+* https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/2020-07-05%2017_32_31%20-%20Sprint%20Backlog%202.png
+* https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/2020-07-05%2017_32_56%20-%20Sprint%20Backlog%203.png
+* https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/2020-07-05%2017_35_37%20-%20Sprint%20Backlog%204.png
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog.
 #### Sprint 1 Backlog: https://github.com/jorgecotillo/green_light_health/projects/1
