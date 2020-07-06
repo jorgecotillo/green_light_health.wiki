@@ -199,6 +199,11 @@ This is session of pair programming where automated UI acceptance tests were wri
 
 Our BDD tested can be found within the source code [here](https://github.com/jorgecotillo/green_light_health/blob/master/src/GreenLightHealth.AutomatedUITests/HomeAutomatedUITests.cs). The BDD tests are high-level UI integration tests designed to capture the desired system behavior. Test such as [this](https://github.com/jorgecotillo/green_light_health/blob/18f3c1ee5d640c17726825e39e68726864e30be2/src/GreenLightHealth.AutomatedUITests/HomeAutomatedUITests.cs#L73) navigate to the web page, look for specific elements to be visible to the user, and make assertions to ensure the desired content is shown. These tests are supplemented within our test pyramid by unit tests which even get as details as ensuring the right styling is applied to various UI elements shown [here](https://github.com/jorgecotillo/green_light_health/blob/18f3c1ee5d640c17726825e39e68726864e30be2/src/GreenLightHealth.Tests/wwwroot/css/SiteCssUnitTests.cs#L161). All tests are setup in the arrange/act/assert pattern. In total we have **8 BDD tests** and **22 unit tests**.
 
+Additional pair/mod TDD / A-TDD progamming sessions:
+* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-3-2020/pair_and_mob_programming
+* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-4-2020/pair-and-mob-programming
+* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-5-2020/pair-programming
+
 ---
 
 > Your team conducts a Sprint Review.
