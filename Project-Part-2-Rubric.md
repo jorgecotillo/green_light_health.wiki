@@ -223,6 +223,10 @@ The sprint demo occurred at the end of our sprint review meeting where we invite
 *Sprint review including stakeholder*
 ![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview2.png)
 
+The stakeholder gave us valuable feedback on the product increment. She asked what would happen if she wanted to attend a business with other members or her family. Would everyone have to have their own app? She also asked how the business would verify the name of the consumer for it to be valuable to them. Was there a way to upload a driver's license or some other mechanism? These questions showed us the value of this functionality to the consumer which help us to refine and prioritize the following user stories:
+* https://github.com/jorgecotillo/green_light_health/issues/114
+* https://github.com/jorgecotillo/green_light_health/issues/115
+
 *More screenshots of sprint review*
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview1.png
