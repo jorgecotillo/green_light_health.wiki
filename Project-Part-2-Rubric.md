@@ -144,8 +144,8 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 
 *The team participated in a Behavior Driven Development exercise. Stories were broken down into behavior test cases and the team "mobbed" to come up with examples to test.*
 ![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-1.png)
-![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-2.png)
-![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-3.png)
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-2.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-3.png
 
 - [BDD Worksheet](https://docs.google.com/spreadsheets/d/12cLaCK6qxtOxFh0cGxtnu5zZN5Wb8GQQmQCN16s7OiY/edit#gid=0)
 
@@ -155,12 +155,14 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 * https://github.com/jorgecotillo/green_light_health/tree/master/img/july-5-2020/sprint-demo 
 
 > Your product increment is working software.
-#### TODO: Videocast of Greenlight in action
+#### Videocast of Greenlight in action
+
+![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/greenLightHealthProductDemo.mov)
 
 > At least one stakeholder attends your sprint review, and you provide evidence that your stakeholder was there. You revise your product backlog based on the feedback you receive.
 #### Screenshot of sprint review including stakeholder
 
-* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview2.png
+![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview2.png)
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview1.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview3.png
