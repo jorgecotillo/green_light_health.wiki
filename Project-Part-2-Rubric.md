@@ -134,25 +134,36 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
 
 
-#### TODO: Sprint backlog task board and burndown (mid-sprint)
+#### Sprint backlog task board and burndown (mid-sprint)
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/Screen%20Shot%202020-07-05%20at%209.33.06%20PM.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/Screen%20Shot%202020-07-05%20at%209.35.24%20PM.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/Screen%20Shot%202020-07-05%20at%209.35.33%20PM.png
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your README.
-#### TODO: Evidence of pair/mob programming involving all members
+#### Evidence of pair/mob programming involving all members
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/sprint1-mobbing1.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/sprint1-mobbing2.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/tddTestingMobeSession.png
+* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-4-2020/pair-and-mob-programming (folder containing images)
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-4-2020/mobbing1.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-4-2020/mobbing1.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-4-2020/mobbing1.png
 
 > There is evidence that you are building your product test-first. (Fall semester only: There is at least 1 BDD / A-TDD test in your test suite, and it passes - 1 point.) There are at least 10 unit tests in your test suite, and they all pass.
-#### TODO: BDD Test, Unit Tests in repo, build as evidence
+#### BDD Test, Unit Tests in repo, build as evidence
 
 *The team participated in a Behavior Driven Development exercise. Stories were broken down into behavior test cases and the team "mobbed" to come up with examples to test.*
 ![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-1.png)
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-2.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-3.png
+* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-2-2020/bdd-example-mapping (folder containing images)
 
 - [BDD Worksheet](https://docs.google.com/spreadsheets/d/12cLaCK6qxtOxFh0cGxtnu5zZN5Wb8GQQmQCN16s7OiY/edit#gid=0)
 
 > Your team conducts a Sprint Review.
 #### Screenshot of Sprint Review meeting
 
-* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-5-2020/sprint-demo 
+* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-5-2020/sprint-review (folder containing images)
 
 > Your product increment is working software.
 #### Videocast of Greenlight in action
