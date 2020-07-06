@@ -19,8 +19,8 @@ Early on in the formation of our team we decided that each member would be a dev
 
 > All of the stories in your sprint backlog have size less than half your forecast velocity. If you noticed PBIs that are too large to get done in a sprint, you refined them by splitting them into smaller stories and estimating the smaller stories.
 
-#### All of the stories in our sprint backlog were less that half the size of our forecast velocity (13 points).
-#### Evidence picture here:
+All of the stories in our sprint backlog were less that half the size of our forecast velocity (13 points).
+Evidence picture here:
 
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog.
