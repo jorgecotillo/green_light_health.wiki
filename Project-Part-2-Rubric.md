@@ -68,9 +68,9 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 	- Next 24 Hours: keep setting up dev environment for front end development and meet with sam and tom to start rolling out changes
 	- Impediments: none
 - Jorge
-	- Last 24 Hours
-	- Next 24 Hours
-	- Impediments
+	- Last 24 Hours: create initial project app skeleton
+	- Next 24 Hours: work on CI/CD using github actions
+	- Impediments: non
 - Thomas
 	- Last 24 Hours
 	- Next 24 Hours
@@ -89,6 +89,10 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 	- Impediments: None
 
 #### July 3, 2020 Scrum Notes
+- Jorge
+        - Last 24 Hours: working on splitting CI/CD using github actions
+	- Next 24 Hours: work on ui tests
+	- Impediments: none
 - Narek
 	- Last 24 Hours: set up rubric in wiki ; added images and screenshots to github
 	- Next 24 Hours: out on account of holiday
@@ -126,6 +130,10 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 	- Impediments: none
 
 #### July 5, 2020 Scrum Notes
+- Jorge
+        - Last 24 Hours: working on UI tests and having the framework ready, also modified our CI/CD to deploy into a test web slot
+	- Next 24 Hours: fix the logout redirect, add unit test
+	- Impediments: none
 - Narek
         - Last 24 Hours: out on account of holiday travel
 	- Next 24 Hours: editing wiki and cleaning up Project Part 2 submission
