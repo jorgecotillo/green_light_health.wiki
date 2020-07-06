@@ -51,10 +51,10 @@ Link to sprint backlog
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. 
 
-Scrum on July 2, 2020: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-2-2020/scrum
-Scrum on July 3, 20202: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-3-2020/scrum
-Scrum on July 4, 20202: TODO
-Scrum on July 5, 20202: TODO
+* Scrum on July 2, 2020: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-2-2020/scrum
+* Scrum on July 3, 20202: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-3-2020/scrum
+* Scrum on July 4, 20202: TODO
+* Scrum on July 5, 20202: TODO
 
 > What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities.
 > What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities. 
