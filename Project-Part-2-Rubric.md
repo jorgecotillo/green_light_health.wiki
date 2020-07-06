@@ -196,6 +196,8 @@ We tracked our standup notes in text for each day below.
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-3.png
 * https://github.com/jorgecotillo/green_light_health/tree/master/img/july-2-2020/bdd-example-mapping (folder containing images)
 
+Our BDD tested can be found within the source code [here](https://github.com/jorgecotillo/green_light_health/blob/master/src/GreenLightHealth.AutomatedUITests/HomeAutomatedUITests.cs).
+
 ---
 
 > Your team conducts a Sprint Review.
