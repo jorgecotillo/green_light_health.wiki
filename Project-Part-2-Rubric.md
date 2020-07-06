@@ -185,3 +185,7 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview1.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview3.png
+
+### Screenshot of sprint review
+
+* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-5-2020/sprint-retro (folder containing images)
