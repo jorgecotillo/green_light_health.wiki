@@ -148,7 +148,9 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 - [BDD Worksheet](https://docs.google.com/spreadsheets/d/12cLaCK6qxtOxFh0cGxtnu5zZN5Wb8GQQmQCN16s7OiY/edit#gid=0)
 
 > Your team conducts a Sprint Review.
-#### TODO: Screenshot of Sprint Review meeting
+#### Screenshot of Sprint Review meeting
+
+* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-5-2020/sprint-demo 
 
 > Your product increment is working software.
 #### TODO: Videocast of Greenlight in action
@@ -156,7 +158,7 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 > At least one stakeholder attends your sprint review, and you provide evidence that your stakeholder was there. You revise your product backlog based on the feedback you receive.
 #### Screenshot of sprint review including stakeholder
 
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview2.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview1.png
-* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview2.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview3.png
