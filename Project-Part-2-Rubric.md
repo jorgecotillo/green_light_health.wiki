@@ -140,6 +140,7 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 #### TODO: BDD Test, Unit Tests in repo, build as evidence
 - [BDD Worksheet](https://docs.google.com/spreadsheets/d/12cLaCK6qxtOxFh0cGxtnu5zZN5Wb8GQQmQCN16s7OiY/edit#gid=0)
 
+
 > Your team conducts a Sprint Review.
 #### TODO: Screenshot of Sprint Review meeting
 
