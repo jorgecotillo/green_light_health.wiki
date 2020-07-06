@@ -50,9 +50,12 @@ Link to sprint backlog
 
 > You have a sprint burndown chart. On the x-axis, you display time markers in units of 1 day. On the y-axis, you display story points remaining to get done. There is a linear curve descending from left to right; the leftmost point of the curve is number of story points in your sprint at sprint day 1; the rightmost point is 0 story points remaining on the last day of the sprint. The burndown chart, or the URL of the burndown chart, is document in your README. Richard can view the burndown chart.
 
-
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. 
-#### TODO: Screenshot evidence of Daily Scrum from Sprint 1
+
+Scrum on July 2, 2020: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-2-2020/scrum
+Scrum on July 3, 20202: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-3-2020/scrum
+Scrum on July 4, 20202: TODO
+Scrum on July 5, 20202: TODO
 
 > What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities.
 > What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities. 
