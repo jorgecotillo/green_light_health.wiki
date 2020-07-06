@@ -157,7 +157,7 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 > Your product increment is working software.
 #### Videocast of Greenlight in action
 
-https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/greenLightHealthProductDemo.mov
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/greenLightHealthProductDemo.mov
 
 > At least one stakeholder attends your sprint review, and you provide evidence that your stakeholder was there. You revise your product backlog based on the feedback you receive.
 #### Screenshot of sprint review including stakeholder
