@@ -40,6 +40,9 @@ Link to sprint backlog
 > What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities.
 > What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities. 
 > Do you see any impediment that prevents me or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan? 
+
+Impediment Removal Plan: The scrum master will find remove all impediments brought up at stand up. After scrum, the team will discuss impediments, if they occur, and scrum master will coordinate efforts to get them resolved.
+
 #### July 2, 2020 Scrum Notes:
 - Brendan
 	- Last 24 Hours: created sprint burn down, started setting up dev environment for front end work
