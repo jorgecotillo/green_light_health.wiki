@@ -60,9 +60,10 @@ Unlike stories, tasks are marked with the label "Task". Tasks also have a label 
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. 
 
-* Scrum on July 2, 2020: https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-2-2020/scrum/sprint1-scrum1.png
-* Scrum on July 3, 20202: https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-3-2020/scrum/2020-07-03%2015_35_07-.png
-* Scrum on July 4, 20202: https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-4-2020/sprint1-scrum2.png
+The notes for scrum will be below, but here are links to the folders where we have screenshots of daily scrum:
+* Scrum on July 2, 2020: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-2-2020/scrum
+* Scrum on July 3, 20202: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-3-2020/scrum
+* Scrum on July 4, 20202: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-4-2020
 * Scrum on July 5, 20202: No pictures taken
 
 ---
