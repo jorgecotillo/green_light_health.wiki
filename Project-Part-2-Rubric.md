@@ -1,6 +1,8 @@
 # Sprint 1
 > You have a forecast of how many story points your team can complete during the sprint. The forecast is documented in your README.
-#### TODO: Forecasted story points
+#### Forecasted story points: 13 points
+
+Evidence: https://github.com/jorgecotillo/green_light_health/projects/2
 
 > The rationale for your forecast is documented in your README.
 #### Rationale for this Forecast:
