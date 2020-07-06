@@ -42,7 +42,7 @@ Each story item in the project board is marked with three GitHub labels to work 
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog.
 
-Unlike stories, tasks are marked with the label "Task". Tasks also have a label with the name of the user story they are associated with, for example [here](https://github.com/jorgecotillo/green_light_health/projects/2).
+Unlike stories, tasks are marked with the label "Task". Tasks also have a label with the name of the user story they are associated with, for example [here](https://github.com/jorgecotillo/green_light_health/issues/101).
 
 ---
 
