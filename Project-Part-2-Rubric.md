@@ -32,6 +32,7 @@ These three items show the estimate for each user story and can be summed to see
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/2020-07-05%2017_35_37%20-%20Sprint%20Backlog%204.png
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog.
+
 Each user story is marked with three GitHub labels to workout some GitHub project board limitations we encountered:
 * The name of the user story
 * The word "user story" to differentiate it from a task.
