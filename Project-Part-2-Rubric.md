@@ -123,6 +123,12 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 	- Next 24 Hours: Finish off remaining UI stories and meet with the team for Sprint Review and Retro
 	- Impediments: none
 
+#### July 5, 2020 Scrum Notes
+- Narek
+        - Last 24 Hours: out on account of holiday travel
+	- Next 24 Hours: editing wiki and cleaning up Project Part 2 submission
+	- Impediments: none
+
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
 
 
