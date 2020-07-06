@@ -173,7 +173,7 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 > At least one stakeholder attends your sprint review, and you provide evidence that your stakeholder was there. You revise your product backlog based on the feedback you receive.
 #### Screenshot of sprint review including stakeholder
 
-![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview2.png)
-* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview.png
-* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview1.png
-* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprintReview3.png
+![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview2.png)
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview1.png
+* https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/sprint-review/sprintReview3.png
