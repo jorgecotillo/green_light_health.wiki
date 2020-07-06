@@ -20,8 +20,13 @@ Early on in the formation of our team we decided that each member would be a dev
 
 > All of the stories in your sprint backlog have size less than half your forecast velocity. If you noticed PBIs that are too large to get done in a sprint, you refined them by splitting them into smaller stories and estimating the smaller stories.
 
-All of the stories in our sprint backlog were less that half the size of our forecast velocity (13 points).
-Evidence picture here:
+All of the stories in our sprint backlog were less that half the size of our forecast velocity (13 points). Here are images of the backlog. Each user story is marked with three GitHub labels to workout some GitHub project board limitations we encountered:
+* The name of the user story
+* The word "user story" to differentiate it from a task.
+* And "X story points" to show how many story points the team estimated it as.
+
+These three items show the estimate for each user story and can be summed to see the total amount of user stories and points the development team pulled into the sprint:
+https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/2020-07-05%2017_30_16%20-%20Sprint%20Backlog%201.png
 
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog.
