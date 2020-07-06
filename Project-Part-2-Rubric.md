@@ -13,9 +13,10 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 
 > You pulled stories into your sprint backlog. You pulled stories from the top of your product backlog. The aggregate size of the stories does not exceed your forecast. Only Development Team members participated in this activity.
 
-
-
-Early on in the formation of our team we decided that each member would be a developer, therefore we participated in this activity as a group Evidence picture here:
+Early on in the formation of our team we decided that each member would be a developer, therefore we participated in this activity as a group. The product backlog was an input to sprint backlog. The team asked questions regarding the PBIs and pulled items into the sprint backlog from there during sprint planning:
+https://github.com/jorgecotillo/green_light_health/blob/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-1.png
+https://github.com/jorgecotillo/green_light_health/blob/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-2.png
+https://github.com/jorgecotillo/green_light_health/blob/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-3.png
 
 > All of the stories in your sprint backlog have size less than half your forecast velocity. If you noticed PBIs that are too large to get done in a sprint, you refined them by splitting them into smaller stories and estimating the smaller stories.
 
