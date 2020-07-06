@@ -4,6 +4,8 @@
 
 Evidence: https://github.com/jorgecotillo/green_light_health/projects/2
 
+--- 
+
 > The rationale for your forecast is documented in your README.
 #### Rationale for this Forecast:
 The rationale for this forecast is based on the team's availability over the next 4 days and is largely an educated 
@@ -11,9 +13,13 @@ guess due to the fact that our team has only recently come together. The team do
 The first story we intend to complete will allow a user to read and accept a health declaration in order to enter
 a concert venue, gym, or restaurant. This initial prototype will be available in some form as a usable web UI.
 
+---
+
 > You pulled stories into your sprint backlog. You pulled stories from the top of your product backlog. The aggregate size of the stories does not exceed your forecast. Only Development Team members participated in this activity.
 
 Early on in the formation of our team we decided that each member would be a developer, therefore we participated in this activity as a group. The product backlog was an input to sprint backlog. The team asked questions regarding the PBIs and pulled items into the sprint backlog from there during sprint planning.
+
+---
 
 > All of the stories in your sprint backlog have size less than half your forecast velocity. If you noticed PBIs that are too large to get done in a sprint, you refined them by splitting them into smaller stories and estimating the smaller stories.
 
@@ -24,11 +30,12 @@ All of the stories in our sprint backlog were less that half the size of our for
 
 These three items show the estimate for each user story and can be summed to see the total amount of user stories and points the development team pulled into the sprint:
 
-
 ![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/2020-07-05%2017_30_16%20-%20Sprint%20Backlog%201.png)
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/2020-07-05%2017_32_31%20-%20Sprint%20Backlog%202.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/2020-07-05%2017_32_56%20-%20Sprint%20Backlog%203.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/2020-07-05%2017_35_37%20-%20Sprint%20Backlog%204.png
+
+---
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog.
 
@@ -42,12 +49,18 @@ https://github.com/jorgecotillo/green_light_health/projects/2
 
 #### Sprint 1 Backlog: https://github.com/jorgecotillo/green_light_health/projects/1
 
+---
+
 > Your sprint backlog, including both stories and tasks, is represented in a kanban board. The kanban board, or a URL of the kanban board, is documented in your README. Richard can view the kanban board.
 Link to sprint backlog
 
 #### Link to sprint burndown: https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgGTjE/edit#gid=1432140175
 
+---
+
 > You have a sprint burndown chart. On the x-axis, you display time markers in units of 1 day. On the y-axis, you display story points remaining to get done. There is a linear curve descending from left to right; the leftmost point of the curve is number of story points in your sprint at sprint day 1; the rightmost point is 0 story points remaining on the last day of the sprint. The burndown chart, or the URL of the burndown chart, is document in your README. Richard can view the burndown chart.
+
+---
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. 
 
@@ -55,6 +68,8 @@ Link to sprint backlog
 * Scrum on July 3, 20202: https://github.com/jorgecotillo/green_light_health/tree/master/img/july-3-2020/scrum
 * Scrum on July 4, 20202: https://github.com/jorgecotillo/green_light_health/blob/master/img/july-4-2020/sprint1-scrum2.png
 * Scrum on July 5, 20202: No pictures taken
+
+---
 
 > What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities.
 > What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities. 
@@ -139,13 +154,16 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 	- Next 24 Hours: editing wiki and cleaning up Project Part 2 submission
 	- Impediments: none
 
-> Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
+---
 
+> Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
 
 #### Sprint backlog task board and burndown (mid-sprint)
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/Screen%20Shot%202020-07-05%20at%209.33.06%20PM.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/Screen%20Shot%202020-07-05%20at%209.35.24%20PM.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/Screen%20Shot%202020-07-05%20at%209.35.33%20PM.png
+
+---
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your README.
 #### Evidence of pair/mob programming involving all members
@@ -156,6 +174,8 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-4-2020/mobbing1.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-4-2020/mobbing1.png
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-4-2020/mobbing1.png
+
+---
 
 > There is evidence that you are building your product test-first. (Fall semester only: There is at least 1 BDD / A-TDD test in your test suite, and it passes - 1 point.) There are at least 10 unit tests in your test suite, and they all pass.
 #### BDD Test, Unit Tests in repo, build as evidence
@@ -168,15 +188,21 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 
 - [BDD Worksheet](https://docs.google.com/spreadsheets/d/12cLaCK6qxtOxFh0cGxtnu5zZN5Wb8GQQmQCN16s7OiY/edit#gid=0)
 
+---
+
 > Your team conducts a Sprint Review.
 #### Screenshot of Sprint Review meeting
 
 * https://github.com/jorgecotillo/green_light_health/tree/master/img/july-5-2020/sprint-review (folder containing images)
 
+---
+
 > Your product increment is working software.
 #### Videocast of Greenlight in action
 
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/greenLightHealthProductDemo.mov
+
+---
 
 > At least one stakeholder attends your sprint review, and you provide evidence that your stakeholder was there. You revise your product backlog based on the feedback you receive.
 #### Screenshot of sprint review including stakeholder
