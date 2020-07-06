@@ -13,7 +13,7 @@ a concert venue, gym, or restaurant. This initial prototype will be available in
 
 > You pulled stories into your sprint backlog. You pulled stories from the top of your product backlog. The aggregate size of the stories does not exceed your forecast. Only Development Team members participated in this activity.
 
-#### Sprint 1 Backlog: https://github.com/jorgecotillo/green_light_health/projects/1
+
 
 Early on in the formation of our team we decided that each member would be a developer, therefore we participated in this activity as a group Evidence picture here:
 
@@ -24,7 +24,7 @@ Evidence picture here:
 
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog.
-#### TODO: Link to sprint backlog
+#### Sprint 1 Backlog: https://github.com/jorgecotillo/green_light_health/projects/1
 
 > Your sprint backlog, including both stories and tasks, is represented in a kanban board. The kanban board, or a URL of the kanban board, is documented in your README. Richard can view the kanban board.
 Link to sprint backlog
