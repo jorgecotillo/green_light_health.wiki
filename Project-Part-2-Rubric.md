@@ -196,11 +196,14 @@ We tracked our standup notes in text for each day below.
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-3.png
 * https://github.com/jorgecotillo/green_light_health/tree/master/img/july-2-2020/bdd-example-mapping (folder containing images)
 
----
+---t
 
 > Your team conducts a Sprint Review.
 
 * [Screenshots of sprint review](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-5-2020/sprint-review)
+
+The sprint demo occurred at the end of our sprint review meeting where we invited out stakeholder to attend. We've separated these images out despite it all being a single meeting:
+* https://github.com/jorgecotillo/green_light_health/tree/master/img/july-5-2020/sprint-demo
 
 ---
 
