@@ -135,10 +135,14 @@ Impediment Removal Plan: The scrum master will find remove all impediments broug
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your README.
 #### TODO: Evidence of pair/mob programming involving all members
+https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/img/sprint1-mobbing1.png
+https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/sprint1-mobbing2.png
 
 > There is evidence that you are building your product test-first. (Fall semester only: There is at least 1 BDD / A-TDD test in your test suite, and it passes - 1 point.) There are at least 10 unit tests in your test suite, and they all pass.
 #### TODO: BDD Test, Unit Tests in repo, build as evidence
 - [BDD Worksheet](https://docs.google.com/spreadsheets/d/12cLaCK6qxtOxFh0cGxtnu5zZN5Wb8GQQmQCN16s7OiY/edit#gid=0)
+https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-5-2020/tddTestingMobeSession.png
+
 
 
 > Your team conducts a Sprint Review.
