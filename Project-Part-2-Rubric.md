@@ -188,8 +188,9 @@ We tracked our standup notes in text for each day below.
 *The team participated in a Behavior Driven Development exercise. Stories were broken down into behavior test cases and the team "mobbed" to come up with examples to test. One of the BDD workbooks can be seen [here](https://docs.google.com/spreadsheets/d/12cLaCK6qxtOxFh0cGxtnu5zZN5Wb8GQQmQCN16s7OiY/edit#gid=0).*
 ![](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-1.png)
 
-*Test driven development, pair programming*
+*Acceptance Test driven development, pair programming*
 ![](https://github.com/jorgecotillo/green_light_health/blob/master/img/july-5-2020/pair-programming/pair-programming-3.png)
+This is session of pair programming where automated UI acceptance tests were written using TDD.
 
 *More screens of pair and mob programming*
 * https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-1-2020/sprint_planning/july-1-2020-sprint-planning-2.png
