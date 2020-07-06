@@ -12,8 +12,7 @@ The first story we intend to complete will allow a user to read and accept a hea
 a concert venue, gym, or restaurant. This initial prototype will be available in some form as a usable web UI.
 
 > You pulled stories into your sprint backlog. You pulled stories from the top of your product backlog. The aggregate size of the stories does not exceed your forecast. Only Development Team members participated in this activity.
-#### Screenshot of Sprint 1 Backlog
-https://github.com/jorgecotillo/green_light_health/projects/1
+#### Screenshot of Sprint 1 Backlog: https://github.com/jorgecotillo/green_light_health/projects/1
 
 Early on in the formation of our team we decided that each member would be a developer, therefore we participated in this activity as a group see picture here:
 
