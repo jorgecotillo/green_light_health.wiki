@@ -149,6 +149,10 @@ We tracked our standup notes in text for each day below.
         - Last 24 Hours: out on account of holiday travel
 	- Next 24 Hours: editing wiki and cleaning up Project Part 2 submission
 	- Impediments: none
+- Brendan
+	- Last 24 Hours: Paired and mobbed with the squad for UI development, held a sprint review and sprint retro with the team
+	- Next 24 Hours: Finish off burndown chart and Project Part 2 submission
+	- Impediments: none
 
 ---
 
