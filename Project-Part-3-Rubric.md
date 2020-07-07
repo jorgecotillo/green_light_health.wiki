@@ -38,9 +38,9 @@
 	- Next 24 Hours
 	- Impediments
 - Narek
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: set up project part 3 rubric ; reviewed backlog ; submitted screenshots
+	- Next 24 Hours: pair/mob with the group to get through user stories
+	- Impediments: can we file a bug about the broken login button?
 - Nicholas
 	- Last 24 Hours: 
 	- Next 24 Hours: 
