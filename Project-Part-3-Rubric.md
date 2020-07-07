@@ -12,6 +12,8 @@
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog. (2pt)
 
+We continued using our stories and task system on Github Projects, exactly the same way as in project Part. See this [task](https://github.com/jorgecotillo/green_light_health/issues/123) in the backlog as an example, which references its parent [story](https://github.com/jorgecotillo/green_light_health/issues/53) by way of a named label.
+
 ---
 
 > Your sprint backlog, including both stories and tasks, is represented in a kanban board. The kanban board, or a URL of the kanban board, is documented in your README. Richard can view the kanban board. (3pt)
