@@ -24,6 +24,7 @@
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. (5pt)
 
+#### July 2, 2020 Scrum Notes:
 ---
 
 > What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities. (5pt)
