@@ -12,7 +12,7 @@
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog. (2pt)
 
-We continued using our stories and task system on Github Projects, exactly the same way as in project Part 2. See this [task](https://github.com/jorgecotillo/green_light_health/issues/123) in the backlog as an example, which references its parent [story](https://github.com/jorgecotillo/green_light_health/issues/53) by way of a named label.
+We continued using our stories and task system on Github Projects, exactly the same way as in [Project Part 2](https://github.com/jorgecotillo/green_light_health/wiki/Project-Part-2-Rubric). See this [task](https://github.com/jorgecotillo/green_light_health/issues/123) in the backlog as an example, which references its parent [story](https://github.com/jorgecotillo/green_light_health/issues/53) by way of a named label.
 
 ---
 
