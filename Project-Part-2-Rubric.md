@@ -156,6 +156,10 @@ We tracked our standup notes in text for each day below.
 	- Last 24 Hours: Paired and mobbed with the squad for UI development, held a sprint review and sprint retro with the team
 	- Next 24 Hours: Finish off burndown chart and Project Part 2 submission
 	- Impediments: none
+- Sam
+	- Last 24 Hours: Update styling of UI pages
+	- Next 24 Hours: Update rubric, take part in Sprint Review and Retrospective
+	- Impediments: none
 
 ---
 
