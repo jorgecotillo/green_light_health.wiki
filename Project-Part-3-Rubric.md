@@ -26,9 +26,9 @@
 
 #### July 7, 2020 Scrum Notes:
 - Brendan
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: Went thru the backlog and started thinking about upcoming stories and how best to complete them in the remaining time
+	- Next 24 Hours: Swarm/ mob on sprint stories and tasks for the final sprint
+	- Impediments: none
 - Jorge
 	- Last 24 Hours: 
 	- Next 24 Hours: 
