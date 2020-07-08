@@ -96,6 +96,8 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 
 > There is evidence that you are building your product test-first. There is at least 1 BDD / A-TDD test in your suite, and it passes. (Fall semester: There are at least 3 BDD / A-TDD tests in your test suite (at least 1 new one this sprint), and it passes.) There are at least 30 unit tests in your test suite (at least 10 new unit tests this sprint), and they all pass. (11pt)
 
+#### TODO: Nick
+
 ---
 
 > You have a Continuous Integration system running. The CI system automatically builds your code every time you merge to master. The CI system executes your tests every time it builds the code. You have provided evidence that your CI system exists and behaves properly. (5pt)
