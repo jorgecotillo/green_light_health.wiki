@@ -85,9 +85,9 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 
 #### July 8, 2020 Scrum Notes:
 - Brendan
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: Paired and mobbed with the team last night on remaining stories, fixed a ui bug this morning
+	- Next 24 Hours: Finish off remaining stories and polish the UI wherever possible
+	- Impediments: none
 - Jorge
 	- Last 24 Hours: 
 	- Next 24 Hours: 
