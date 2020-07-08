@@ -46,6 +46,8 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. (5pt)
 
+**Evidence:** [Screenshots of team met in scrum on July 7](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-7-2020/scrum)
+
 > What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities. (5pt)
 
 > What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities. (5pt)
@@ -84,6 +86,9 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 ---
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your README. (5pt)
+
+**Evidence:** [The team mobbed on user stories on July 7](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-7-2020/pair-and-mob-programming)
+
 
 ---
 
