@@ -10,9 +10,7 @@
 
 > You pulled stories into your sprint backlog. You pulled stories from the top of your product backlog. The aggregate size of the stories does not exceed your forecast. Only Development Team members participated in this activity. (4pt)
 
-[Sprint backlog contains stories](https://github.com/jorgecotillo/green_light_health/projects/3)
-
-[Top items from product backlog are in progress](https://github.com/jorgecotillo/green_light_health/projects/1)
+**Evidence:** [Sprint backlog contains stories](https://github.com/jorgecotillo/green_light_health/projects/3), [Top items from product backlog are in progress](https://github.com/jorgecotillo/green_light_health/projects/1)
 
 **Aggregate size:** 5, where 2 stories are worth 2 points and 1 story is worth 1 point. None are more than half of the sprint forecast.
 
