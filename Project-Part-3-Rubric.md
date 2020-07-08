@@ -83,6 +83,32 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 	- Impediments: none
 ---
 
+#### July 8, 2020 Scrum Notes:
+- Brendan
+	- Last 24 Hours: 
+	- Next 24 Hours: 
+	- Impediments: 
+- Jorge
+	- Last 24 Hours: 
+	- Next 24 Hours: 
+	- Impediments: 
+- Thomas
+	- Last 24 Hours
+	- Next 24 Hours
+	- Impediments
+- Narek
+	- Last 24 Hours: 
+	- Next 24 Hours: 
+	- Impediments: 
+- Nicholas
+	- Last 24 Hours: 
+	- Next 24 Hours: 
+	- Impediments: 
+- Sam
+	- Last 24 Hours: 
+	- Next 24 Hours: 
+	- Impediments: 
+---
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README. (2pt)
 
 ---
