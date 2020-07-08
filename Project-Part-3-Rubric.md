@@ -1,8 +1,10 @@
 > You have a forecast of how many story points your team can complete during the sprint. Your forecast is based on the Yesterday's Weather forecasting pattern. The forecast is documented in your README. (1pt)
 
-*Story points forecast:* 7 points
-*Evidence:* [3 stories in sprint backlog](https://github.com/jorgecotillo/green_light_health/projects/3)
-*Note:* Learning from our previous sprint performance (cleared 7 points out of 13 forecasted), we used Yesterday's Weather to set this goal.
+**Story points forecast:** 7 points
+
+**Evidence:** [3 stories in sprint backlog](https://github.com/jorgecotillo/green_light_health/projects/3)
+
+**Note:** Learning from our previous sprint performance (cleared 7 points out of 13 forecasted), we used Yesterday's Weather to set this goal.
 
 ---
 
