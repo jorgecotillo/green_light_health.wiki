@@ -100,9 +100,13 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 
 > You have a Continuous Integration system running. The CI system automatically builds your code every time you merge to master. The CI system executes your tests every time it builds the code. You have provided evidence that your CI system exists and behaves properly. (5pt)
 
+#### TODO: Jorge
+
 ---
 
 > You have a Continuous Deployment system running. The CD system deploys your software to a production-like environment. The CD system executes additional tests of your software in the production-like environment. The CD system deploys your software to a live production environment. Your live production environment works properly. You have provided evidence that your CD system exists and behaves properly. (5pt)
+
+#### TODO: Jorge
 
 ---
 
