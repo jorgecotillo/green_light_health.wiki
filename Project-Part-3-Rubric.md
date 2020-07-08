@@ -46,7 +46,9 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. (5pt)
 
-**Evidence:** [Screenshots of team met in scrum on July 7](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-7-2020/scrum)
+**Evidence:** [Screenshots of team in scrum on July 7](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-7-2020/scrum)
+
+---
 
 > What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities. (5pt)
 
