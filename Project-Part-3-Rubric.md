@@ -40,9 +40,17 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 
 > You have a sprint burndown chart. On the x-axis, you display time markers in units of 1 day. On the y-axis, you display story points remaining to get done. There is a linear curve descending from left to right; the leftmost point of the curve is number of story points in your sprint at sprint day 1; the rightmost point is 0 story points remaining on the last day of the sprint. The burndown chart, or the URL of the burndown chart, is document in your README. Richard can view the burndown chart. (8pt)
 
+**Burndown chart:** https://docs.google.com/spreadsheets/d/1wAimr26wow8j6nflQbo_E_7oXwHJKrT59--CRPgGTjE/edit?usp=sharing
+
 ---
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. (5pt)
+
+> What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities. (5pt)
+
+> What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities. (5pt)
+
+> Do you see any impediment that prevents me or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan? (3pt)
 
 #### July 7, 2020 Scrum Notes:
 - Brendan
@@ -69,14 +77,6 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 	- Last 24 Hours: 
 	- Next 24 Hours: 
 	- Impediments: 
----
-
-> What did you do in the last 24 hours that helped the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members did which activities. (5pt)
-
-> What will you do in the next 24 hours to help the Development Team meet the Sprint Goal? Annotate your team's response so it's clear which team members plan to do which activities. (5pt)
-
-> Do you see any impediment that prevents me or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan? (3pt)
-
 ---
 
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README. (2pt)
