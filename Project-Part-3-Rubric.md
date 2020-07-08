@@ -12,7 +12,7 @@
 
 **Evidence:** [Sprint backlog contains stories](https://github.com/jorgecotillo/green_light_health/projects/3), [Top items from product backlog are in progress](https://github.com/jorgecotillo/green_light_health/projects/1)
 
-**Aggregate size:** 5, where 2 stories are worth 2 points and 1 story is worth 1 point. None are more than half of the sprint forecast.
+**Aggregate size:** 5, where 2 stories are worth 2 points and 1 story is worth 1 point.
 
 [Screenshots of development team members participating in sprint planning](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-6-2020/sprint-planning)
 
@@ -20,11 +20,15 @@
 
 > All of the stories in your sprint backlog have size less than half your forecast velocity. If you noticed PBIs that are too large to get done in a sprint, you refined them by splitting them into smaller stories and estimating the smaller stories. (1pt)
 
+**Evidence:** See above. None of our stories are worth more than half of the sprint forecast. 2 is not larger than 2.5.
+
+**Note:** During sprint planning, we reduced the size of a larger story about "displaying the user's name" into the multiple stories seen in our sprint backlog.
+
 ---
 
 > You decomposed stories into tasks. The tasks are clearly listed in your sprint backlog. (2pt)
 
-We continued using our stories and task system on Github Projects, exactly the same way as in [Project Part 2](https://github.com/jorgecotillo/green_light_health/wiki/Project-Part-2-Rubric). See this [task](https://github.com/jorgecotillo/green_light_health/issues/123) in the backlog as an example, which references its parent [story](https://github.com/jorgecotillo/green_light_health/issues/53) by way of a named label.
+We continued using our Kanban system for stories and tasks on Github Projects, exactly the same way as in [Project Part 2](https://github.com/jorgecotillo/green_light_health/wiki/Project-Part-2-Rubric). See this [task](https://github.com/jorgecotillo/green_light_health/issues/123) in the backlog as an example, which references its parent [story](https://github.com/jorgecotillo/green_light_health/issues/53) by way of a named label.
 
 ---
 
