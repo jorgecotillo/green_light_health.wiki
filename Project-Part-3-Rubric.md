@@ -97,9 +97,9 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 	- Next 24 Hours
 	- Impediments
 - Narek
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: mobbed with team on user name story ; did rubric wiki work
+	- Next 24 Hours: continue rubric wiki ; write up slides for presentation
+	- Impediments: none
 - Nicholas
 	- Last 24 Hours: 
 	- Next 24 Hours: 
