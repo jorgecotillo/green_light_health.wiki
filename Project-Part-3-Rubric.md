@@ -78,7 +78,7 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 	- Next 24 Hours: 
 	- Impediments: 
 - Sam
-	- Last 24 Hours: pair/mob with the teammates on tasks
+	- Last 24 Hours: pair/mob programmed with teammates on tasks
 	- Next 24 Hours: pair/mob program, update wiki
 	- Impediments: none
 ---
