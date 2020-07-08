@@ -14,7 +14,7 @@
 
 **Aggregate size:** 5, where 2 stories are worth 2 points and 1 story is worth 1 point. None are more than half of the sprint forecast.
 
-[Screenshots of team members participated in sprint planning](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-6-2020/sprint-planning)
+[Screenshots of development team members participating in sprint planning](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-6-2020/sprint-planning)
 
 ---
 
