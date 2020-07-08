@@ -22,7 +22,7 @@
 
 **Evidence:** See above. None of our stories are worth more than half of the sprint forecast. 2 is not larger than 2.5.
 
-**Note:** During sprint planning, we reduced the size of a larger story about "displaying the user's name" into the multiple stories seen in our sprint backlog.
+**Note:** During sprint planning, we reduced the size of a larger story about "registering and displaying the user's name" into the multiple stories seen in our sprint backlog.
 
 ---
 
@@ -33,6 +33,8 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 ---
 
 > Your sprint backlog, including both stories and tasks, is represented in a kanban board. The kanban board, or a URL of the kanban board, is documented in your README. Richard can view the kanban board. (3pt)
+
+**Evidence:** Again, we tracked everything in a [Kanban board](https://github.com/jorgecotillo/green_light_health/projects/3) hosted on Github Projects.
 
 ---
 
