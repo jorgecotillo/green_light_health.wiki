@@ -78,9 +78,9 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 	- Next 24 Hours: 
 	- Impediments: 
 - Sam
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: pair/mob with the teammates on tasks
+	- Next 24 Hours: pair/mob program, update wiki
+	- Impediments: none
 ---
 
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README. (2pt)
