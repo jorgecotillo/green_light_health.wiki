@@ -1,14 +1,22 @@
 > You have a forecast of how many story points your team can complete during the sprint. Your forecast is based on the Yesterday's Weather forecasting pattern. The forecast is documented in your README. (1pt)
 
-**Story points forecast:** 7 points
+**Story points forecast:** 5 points
 
 **Evidence:** [3 stories in sprint backlog](https://github.com/jorgecotillo/green_light_health/projects/3)
 
-**Note:** Learning from our previous sprint performance (cleared 7 points out of 13 forecasted), we used Yesterday's Weather to set this goal.
+**Note:** We learned from our previous sprint performance (cleared 7 points out of 13 forecasted) via Yesterday's Weather. We then decreased Yesterday's Weather by 30% to account for the short sprint to set this goal.
 
 ---
 
 > You pulled stories into your sprint backlog. You pulled stories from the top of your product backlog. The aggregate size of the stories does not exceed your forecast. Only Development Team members participated in this activity. (4pt)
+
+[Sprint backlog contains stories](https://github.com/jorgecotillo/green_light_health/projects/3)
+
+[Top items from product backlog are in progress](https://github.com/jorgecotillo/green_light_health/projects/1)
+
+**Aggregate size:** 5, where 2 stories are worth 2 points and 1 story is worth 1 point. None are more than half of the sprint forecast.
+
+[Screenshots of team members participated in sprint planning](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-6-2020/sprint-planning)
 
 ---
 
