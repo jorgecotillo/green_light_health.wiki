@@ -116,6 +116,13 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 ---
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README. (2pt)
 
+[Midsprint burndown - July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/2020-07-07_midsprint_backlog.png)
+
+[Midsprint burndown - July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/2020-07-08_midsprint_backlog2.png)
+
+[Sprint backlog at end of sprint](https://github.com/jorgecotillo/green_light_health/projects/3)
+
+
 ---
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your README. (5pt)
