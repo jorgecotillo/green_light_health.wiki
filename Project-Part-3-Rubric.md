@@ -47,8 +47,9 @@ Here is the team as they near completion of the sprint backlog where all tasks a
 
 > Your sprint backlog, including both stories and tasks, is represented in a kanban board. The kanban board, or a URL of the kanban board, is documented in your README. Richard can view the kanban board. (3pt)
 
-**Evidence:** Again, we tracked everything in a [Kanban board](https://github.com/jorgecotillo/green_light_health/projects/3) hosted on Github Projects.
+**Evidence:** Again, we tracked everything in a [Sprint Backlog Kanban board](https://github.com/jorgecotillo/green_light_health/projects/3) hosted on Github Projects.
 
+Also, please again see the image above where all tasks are visible on the sprint backlog.
 ---
 
 > You have a sprint burndown chart. On the x-axis, you display time markers in units of 1 day. On the y-axis, you display story points remaining to get done. There is a linear curve descending from left to right; the leftmost point of the curve is number of story points in your sprint at sprint day 1; the rightmost point is 0 story points remaining on the last day of the sprint. The burndown chart, or the URL of the burndown chart, is document in your README. Richard can view the burndown chart. (8pt)
