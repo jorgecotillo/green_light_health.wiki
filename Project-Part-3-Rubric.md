@@ -4,7 +4,9 @@
 
 **Evidence:** [3 stories in sprint backlog](https://github.com/jorgecotillo/green_light_health/projects/3)
 
-**Note:** In Sprin-1, we closed 7 of 13 points we forecasted. And that became our Yesterday's Weather. Putting the shorter time we have for Sprint-2, we forecast we can close about 30% less than our Yesterday's Weather.
+**Note:** In Sprint-1, we closed 7 of 13 points we forecasted. And that became our Yesterday's Weather. Putting the shorter time we have for Sprint-2, we forecast we can close about 30% less than our Yesterday's Weather.
+
+![](https://github.com/jorgecotillo/green_light_health/blob/master/img/july-6-2020/sprint-planning/2020-07-06_Sprint2_Backlog.png)
 
 ---
 
