@@ -4,7 +4,7 @@
 
 **Evidence:** [3 stories in sprint backlog](https://github.com/jorgecotillo/green_light_health/projects/3)
 
-**Note:** We learned from our previous sprint performance (cleared 7 points out of 13 forecasted) via Yesterday's Weather. We then decreased Yesterday's Weather by 30% to account for the short sprint to set this goal.
+**Note:** In Sprin-1, we closed 7 of 13 points we forecasted. And that became our Yesterday's Weather. Putting the shorter time we have for Sprint-2, we forecast we can close about 30% less than our Yesterday's Weather.
 
 ---
 
