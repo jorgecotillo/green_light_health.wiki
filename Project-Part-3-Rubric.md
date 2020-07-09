@@ -148,6 +148,7 @@ We continued using our Kanban system for stories and tasks on Github Projects, e
 > Your Product Owner explains your product's far vision and near vision. You use big visible information radiators (e.g., posters or a slide deck) to facilitate your stakeholders' ability to follow along. (3pt)
 
 **Evidence:** [Sprint Review Slide Deck](https://docs.google.com/presentation/d/1QUXYq2i7pGnxnVKYJxan3hSKqb0uEIUUYS9ZyGlhlSo/edit#slide=id.p)
+
 ---
 
 > Your PO describes your stakeholders and user personas. You use big visible information radiators (e.g., posters or a slide deck) to facilitate your stakeholders' ability to follow along. (5pt)
