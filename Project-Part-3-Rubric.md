@@ -157,6 +157,9 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 **Evidence:** [Tests passed](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/ci-cd-gh-actions/SharedScreenshot2.jpg)
 
+**Note:** We used Github Actions as our CI/CD system. There is a PR flow, and a deployment flow defined [here](https://github.com/jorgecotillo/green_light_health/actions).
+
+
 ---
 
 > You have a Continuous Deployment system running. The CD system deploys your software to a production-like environment. The CD system executes additional tests of your software in the production-like environment. The CD system deploys your software to a live production environment. Your live production environment works properly. You have provided evidence that your CD system exists and behaves properly. (5pt)
