@@ -79,9 +79,9 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 	- Next 24 Hours: pair/mob with the group to get through user stories
 	- Impediments: can we file a bug about the broken login button?
 - Nicholas
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: pair/mob programming on first user, sprint planning, and product backlog grooming, 
+	- Next 24 Hours: pair/mob programming on first and second user stories
+	- Impediments: None
 - Sam
 	- Last 24 Hours: pair/mob programmed with teammates on tasks
 	- Next 24 Hours: pair/mob program, update wiki
@@ -106,9 +106,9 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 	- Next 24 Hours: continue rubric wiki ; write up slides for presentation
 	- Impediments: none
 - Nicholas
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: pair/mob programming where we finished the first two user stories
+	- Next 24 Hours: pair/mob programming to finish the final user story and resolve any bugs
+	- Impediments: we need to finalize our sprint review/rehearsal time --(sprint review/rehearsal occurred 7-8PM PST on July 8)
 - Sam
 	- Last 24 Hours: mobbed with team, updated wiki rubric
 	- Next 24 Hours: rehears Sprint Review, updated wiki, do Sprint Review in-class
