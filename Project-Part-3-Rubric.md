@@ -182,6 +182,8 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 **Evidence:** Team presented in class today, July 9th 2020.
 
+**Evidence:** [Sprint has now closed](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-9-2020)
+
 ---
 
 > Your Product Owner explains your product's far vision and near vision. You use big visible information radiators (e.g., posters or a slide deck) to facilitate your stakeholders' ability to follow along. (3pt)
