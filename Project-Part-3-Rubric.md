@@ -16,7 +16,10 @@ Here is the sprint backlog in action mid-sprint:
 
 > You pulled stories into your sprint backlog. You pulled stories from the top of your product backlog. The aggregate size of the stories does not exceed your forecast. Only Development Team members participated in this activity. (4pt)
 
-**Evidence:** [Sprint backlog contains stories](https://github.com/jorgecotillo/green_light_health/projects/3), [Top items from product backlog are in progress](https://github.com/jorgecotillo/green_light_health/projects/1)
+**Evidence:** [Sprint Backlog](https://github.com/jorgecotillo/green_light_health/projects/3), [Product Backlog](https://github.com/jorgecotillo/green_light_health/projects/1)
+
+Here is the development team dragging items from the top of the backlog into the current sprint backlog during sprint planning:
+![Development Team Selects Stories from Top of Backlog](https://github.com/jorgecotillo/green_light_health/blob/master/img/july-6-2020/sprint-planning/2020-07-06_sprint2_backlog_dono.png)
 
 **Aggregate size:** 5, where 2 stories are worth 2 points and 1 story is worth 1 point. This is the same as our forecast of 5.
 
