@@ -131,12 +131,14 @@ We tracked our standup notes in text for each day below.
 ---
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README. (2pt)
 
-**Evidence:** [Midsprint burndown - July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/2020-07-07_midsprint_backlog.png)
+**Evidence:** [Mid-Sprint Backlog - July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/2020-07-07_midsprint_backlog.png)
 
-**Evidence:** [Midsprint burndown - July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/2020-07-08_midsprint_backlog2.png)
+**Evidence:** [Mid-Sprint burndown - July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/2020-07-08_midsprint_backlog2.png)
 
 **Evidence:** [Sprint backlog at end of sprint](https://github.com/jorgecotillo/green_light_health/projects/3)
 
+Here is the updated forecast/burndown in the middle of the sprint: 
+![Mid-Sprint Burndown](https://github.com/jorgecotillo/green_light_health/blob/master/img/july-8-2020/mid-sprint/forecast-burndown.png)
 
 ---
 
