@@ -49,9 +49,9 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. (5pt)
 
-**Evidence:** [Screenshot of team in scrum on July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/scrum/2020-07-07%2016_08_42-.png)
+**Evidence:** [Screenshot of Daily Scrum - July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/scrum/2020-07-07%2016_08_42-.png)
 
-**Evidence:** [Screenshot of team in scrum on July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/scrum/2020-07-08_scrum1.png)
+**Evidence:** [Screenshot of Daily Scrum - July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/scrum/2020-07-08_scrum1.png)
 
 ---
 
@@ -116,11 +116,11 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 ---
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README. (2pt)
 
-[Midsprint burndown - July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/2020-07-07_midsprint_backlog.png)
+**Evidence:** [Midsprint burndown - July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/2020-07-07_midsprint_backlog.png)
 
-[Midsprint burndown - July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/2020-07-08_midsprint_backlog2.png)
+**Evidence:** [Midsprint burndown - July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/2020-07-08_midsprint_backlog2.png)
 
-[Sprint backlog at end of sprint](https://github.com/jorgecotillo/green_light_health/projects/3)
+**Evidence:** [Sprint backlog at end of sprint](https://github.com/jorgecotillo/green_light_health/projects/3)
 
 
 ---
