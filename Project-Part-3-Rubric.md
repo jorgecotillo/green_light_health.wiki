@@ -180,7 +180,7 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 > Your team conducts an in-class Sprint Review. (1pt)
 
-#### TODO: upload pics from in-class Sprint Review.
+**Evidence:** Team presented in class today, July 9th 2020.
 
 ---
 
