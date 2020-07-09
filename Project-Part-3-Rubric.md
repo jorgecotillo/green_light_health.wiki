@@ -67,9 +67,9 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 	- Next 24 Hours: Swarm/ mob on sprint stories and tasks for the final sprint
 	- Impediments: none
 - Jorge
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: Worked on UI tasks, Javascript functions specifically
+	- Next 24 Hours: Work on refactor and CSS styles
+	- Impediments: none
 - Thomas
 	- Last 24 Hours
 	- Next 24 Hours
@@ -94,9 +94,9 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 	- Next 24 Hours: Finish off remaining stories and polish the UI wherever possible
 	- Impediments: none
 - Jorge
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: Paired and mobbed with the team to finalize some refactor and adjust our Javascript
+	- Next 24 Hours: Finalize the pending tasks (wiki rubric, screenshots, making sure infra is ready) for tomorrow's demo
+	- Impediments: none
 - Thomas
 	- Last 24 Hours
 	- Next 24 Hours
@@ -148,13 +148,25 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 > You have a Continuous Integration system running. The CI system automatically builds your code every time you merge to master. The CI system executes your tests every time it builds the code. You have provided evidence that your CI system exists and behaves properly. (5pt)
 
-#### TODO: Jorge
+**Evidence:** [Pull Request runs 'Build & Test' Github Action automatically](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/ci-cd-gh-actions/SharedScreenshot1.jpg)
+
+**Evidence:** [Tests passed](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/ci-cd-gh-actions/SharedScreenshot2.jpg)
 
 ---
 
 > You have a Continuous Deployment system running. The CD system deploys your software to a production-like environment. The CD system executes additional tests of your software in the production-like environment. The CD system deploys your software to a live production environment. Your live production environment works properly. You have provided evidence that your CD system exists and behaves properly. (5pt)
 
-#### TODO: Jorge
+**Evidence:** [Pull Request merge runs 'Build & Test & Deploy' Github Action automatically](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/ci-cd-gh-actions/SharedScreenshot3.jpg)
+
+**Evidence:** [Tests passed](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/ci-cd-gh-actions/SharedScreenshot4.jpg)
+
+**Evidence:** [Auto Deploy starts](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/ci-cd-gh-actions/SharedScreenshot5.jpg)
+
+**Evidence:** [Test site updated](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/ci-cd-gh-actions/SharedScreenshot6.jpg)
+
+**Evidence:** [Production deployment](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/ci-cd-gh-actions/SharedScreenshot9.jpg)
+
+**Evidence:** [Production updated](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/ci-cd-gh-actions/SharedScreenshot10.jpg)
 
 ---
 
