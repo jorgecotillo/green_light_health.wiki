@@ -4,6 +4,9 @@
 
 **Evidence:** [3 stories in sprint backlog](https://github.com/jorgecotillo/green_light_health/projects/3)
 
+Here is the sprint backlog in action mid-sprint:
+![Mid-Sprint Sprint Backlog](https://github.com/jorgecotillo/green_light_health/blob/master/img/july-8-2020/mid-sprint/midsprint-backlog.png)
+
 **Note:** In Sprint-1, we closed 7 of 13 points we forecasted. And that became our Yesterday's Weather. Given the shorter time we have for Sprint-2, we forecast we can close about 30% less than our Yesterday's Weather. Our forecast for Sprint-2 is to deliver **5 story points**.
 
 ![](https://github.com/jorgecotillo/green_light_health/blob/master/img/july-6-2020/sprint-planning/2020-07-06_Sprint2_Backlog.png)
