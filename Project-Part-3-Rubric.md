@@ -71,8 +71,8 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 	- Next 24 Hours: Work on refactor and CSS styles
 	- Impediments: none
 - Thomas
-	- Last 24 Hours
-	- Next 24 Hours
+	- Last 24 Hours: mob with front end team and backlog review
+	- Next 24 Hours: Mob UI and tests for new user stories
 	- Impediments
 - Narek
 	- Last 24 Hours: set up project part 3 rubric ; reviewed backlog ; submitted screenshots
@@ -98,8 +98,8 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 	- Next 24 Hours: Finalize the pending tasks (wiki rubric, screenshots, making sure infra is ready) for tomorrow's demo
 	- Impediments: none
 - Thomas
-	- Last 24 Hours
-	- Next 24 Hours
+	- Last 24 Hours: mob programmed username
+	- Next 24 Hours: More mobbing, resolving any bugs
 	- Impediments
 - Narek
 	- Last 24 Hours: mobbed with team on user name story ; did rubric wiki work
