@@ -259,6 +259,6 @@ Demonstrated during in-class Sprint Review.
 
 > You rehearsed your sprint review at least once before the event. (1pt)
 
-**Evidence:** [Team rehearsal screenshot](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/rehearsal/2020-07-08_demo-dryrun.png)
+**Evidence:** [Team rehearsal screenshot](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/rehearsal/2020-07-08_demo-dryrun.png) (one rehearsal of many)
 
 
