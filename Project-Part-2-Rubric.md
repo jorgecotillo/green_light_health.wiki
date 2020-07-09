@@ -86,8 +86,8 @@ We tracked our standup notes in text for each day below.
 	- Next 24 Hours: work on CI/CD using github actions
 	- Impediments: non
 - Thomas
-	- Last 24 Hours
-	- Next 24 Hours
+	- Last 24 Hours: Started setting up dev enviornment, sprint planning
+	- Next 24 Hours: mob with front end dev team
 	- Impediments
 - Narek
 	- Last 24 Hours: rubric PR; setting up dev environment for F#/C#
