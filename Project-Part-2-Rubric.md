@@ -88,7 +88,7 @@ We tracked our standup notes in text for each day below.
 - Thomas
 	- Last 24 Hours: Started setting up dev enviornment, sprint planning
 	- Next 24 Hours: mob with front end dev team
-	- Impediments
+	- Impediments: none
 - Narek
 	- Last 24 Hours: rubric PR; setting up dev environment for F#/C#
 	- Next 24 Hours: continue rubric-ing for project part 2; look into simple backend server
@@ -124,6 +124,9 @@ We tracked our standup notes in text for each day below.
 	- Last 24 Hours: Setup dev environment, scrum standup, BDD rule/examples exercise, mob/pair program 1st user story
 	- Next 24 Hours: mob/pair program UI - 1st user story 
 	- Impediments: None
+- Thomas
+        - Last 24 Hours: Dev environment setup, front end mob (health declaration and accept/decline buttons)
+        - Next 24 Hours: Front end unit testing, front end mob
 
 #### July 4, 2020 Scrum Notes
 - Jorge
@@ -142,6 +145,9 @@ We tracked our standup notes in text for each day below.
 	- Last 24 Hours: Paired and mobbed with the squad for UI development and transition ui into bootstrap, switched the sprint burndown chart over to google docs
 	- Next 24 Hours: Finish off remaining UI stories and meet with the team for Sprint Review and Retro
 	- Impediments: none
+- Thomas
+        - Last 24 Hours: Front end mob and began unit tests
+        - Next 24 Hours: Sprint Review/Retro, Finish off front end stories
 
 #### July 5, 2020 Scrum Notes
 - Jorge
@@ -160,7 +166,9 @@ We tracked our standup notes in text for each day below.
 	- Last 24 Hours: Update styling of UI pages
 	- Next 24 Hours: Update rubric, take part in Sprint Review and Retrospective
 	- Impediments: none
-
+-Thomas
+        - Last 24 Hours: Sprint review and retro, Front end team mob
+        - Next 24 Hours: prep Project Part 2 submission
 ---
 
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README.
