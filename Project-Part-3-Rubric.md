@@ -14,7 +14,7 @@
 
 **Evidence:** [Sprint backlog contains stories](https://github.com/jorgecotillo/green_light_health/projects/3), [Top items from product backlog are in progress](https://github.com/jorgecotillo/green_light_health/projects/1)
 
-**Aggregate size:** 5, where 2 stories are worth 2 points and 1 story is worth 1 point.
+**Aggregate size:** 5, where 2 stories are worth 2 points and 1 story is worth 1 point. This is the same as our forecast of 5.
 
 
 [Screenshots of development team members participating in sprint planning](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-6-2020/sprint-planning)
