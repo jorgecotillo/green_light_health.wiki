@@ -72,6 +72,10 @@ Also, please again see the image above where all tasks are visible on the sprint
 
 > Do you see any impediment that prevents me or the Development Team from meeting the Sprint Goal? What are the impediments? What is your impediment removal plan? (3pt)
 
+Impediment Removal Plan: The scrum master will find remove all impediments brought up at stand up. After scrum, the team will discuss impediments, if they occur, and scrum master will coordinate efforts to get them resolved.
+
+We tracked our standup notes in text for each day below.
+
 #### July 7, 2020 Scrum Notes:
 - Brendan
 	- Last 24 Hours: Went thru the backlog and started thinking about upcoming stories and how best to complete them in the remaining time
