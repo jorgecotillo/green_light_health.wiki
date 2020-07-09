@@ -138,7 +138,7 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 **Evidence:** [Screenshot of test failing](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/pair-and-mob-programming/2020-07-07%2017_28_50-.png)
 
-**Evidence:** [Screenshot of test failing](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/pair-and-mob-programming/2020-07-07%2017_51_26-.png)
+**Evidence:** [Screenshot of test passing! Yay!](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/pair-and-mob-programming/2020-07-07%2017_51_26-.png)
 
 ---
 
