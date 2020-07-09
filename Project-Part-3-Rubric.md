@@ -49,7 +49,8 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. (5pt)
 
-**Evidence:** [Screenshots of team in scrum on July 7](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-7-2020/scrum)
+**Evidence:** [Screenshots of team in scrum on July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/scrum/2020-07-07_scrum.png)
+**Evidence:** [Screenshots of team in scrum on July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/scrum/2020-07-08_scrum1.png)
 
 ---
 
