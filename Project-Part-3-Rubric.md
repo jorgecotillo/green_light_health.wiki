@@ -40,6 +40,9 @@ Here is the development team dragging items from the top of the backlog into the
 
 We continued using our [Kanban](https://github.com/jorgecotillo/green_light_health/projects/3) system for stories and tasks on Github Projects, exactly the same way as in [Project Part 2](https://github.com/jorgecotillo/green_light_health/wiki/Project-Part-2-Rubric). Tasks are labeled in yellow "task" label. See this [task](https://github.com/jorgecotillo/green_light_health/issues/123) in the backlog as an example, which references its parent [story](https://github.com/jorgecotillo/green_light_health/issues/53) by way of a named label.
 
+Here is the team as they near completion of the sprint backlog where all tasks are created before the end of sprint planning:
+![Developers Decompose User Stories in Tasks During Sprint Planning](https://github.com/jorgecotillo/green_light_health/blob/master/img/july-6-2020/sprint-planning/2020-07-06%2017_55_56-.png)
+
 ---
 
 > Your sprint backlog, including both stories and tasks, is represented in a kanban board. The kanban board, or a URL of the kanban board, is documented in your README. Richard can view the kanban board. (3pt)
