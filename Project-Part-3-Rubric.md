@@ -127,8 +127,12 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 > There is evidence that you paired or mobbed on your code. The evidence could be a photo or video of your team working together, or it could be some other kind of evidence. The evidence is included in your README. (5pt)
 
-**Evidence:** [The team mobbed on user stories on July 7](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-7-2020/pair-and-mob-programming)
 
+**Evidence:** [Mob/pair programming - July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/pair-and-mob-programming/2020-07-07_mobbing1.png)
+
+**Evidence:** [Mob/pair programming - July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/pair-and-mob-programming/2020-07-08_mobbing1.png)
+
+**Evidence:** [More mob/pair programming screenshots](https://github.com/jorgecotillo/green_light_health/tree/master/img/july-7-2020/pair-and-mob-programming)
 
 ---
 
