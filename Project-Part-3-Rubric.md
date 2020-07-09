@@ -172,38 +172,54 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 > Your PO describes your stakeholders and user personas. You use big visible information radiators (e.g., posters or a slide deck) to facilitate your stakeholders' ability to follow along. (5pt)
 
+Demonstrated during in-class Sprint Review
+
 ---
 
 > Your Development Team demonstrates your product increment. You demonstrate each product backlog item that you completed. You use big visible information radiators (e.g., your sprint backlog with details of the user stories) to facilitate your stakeholders' ability to follow along. (3pt)
+
+Demonstrated during in-class Sprint Review
 
 ---
 
 > Your product increment is working software. (1pt)
 
+Demonstrated during in-class Sprint Review - [see here.](https://cscis71-green-light-health.azurewebsites.net) 
+
 ---
 
 > Your PO solicits feedback from your stakeholders (using class attendees as stand-ins). You ask them what they would like the next product increment to contain, now that they've seen this increment. You revise your product backlog based on the feedback you receive. (3pt)
+
+Demonstrated during in-class Sprint Review.
 
 ---
 
 > Your PO shares future plans for your product. (1pt)
 
+Demonstrated during in-class Sprint Review.
+
 ---
 
 > Your PO begins the sprint review by stating its purpose. You welcome your stakeholders to the event, tell them how grateful you are for their participation, and that you're eager to hear their feedback after you show them the product increment. (4pt)
+
+Demonstrated during in-class Sprint Review.
 
 ---
 
 > Your PO wraps up the sprint review with a forecast of what you might deliver in the next sprint (pretend there will be a next sprint), a brief summary of this sprint review, and a message of gratitude to your Scrum team and stakeholders. (3pt)
 
+Demonstrated during in-class Sprint Review.
+
 ---
 
 > Your Scrum Master facilitates as needed: keep track of time, prompt your PO and Development Team at the right moments, etc. (2pt)
+
+Demonstrated during in-class Sprint Review.
 
 ---
 
 > You rehearsed your sprint review at least once before the event. (1pt)
 
-#### TODO: Add rehearsal screenshot.
+**Evidence:** [Team rehearsal screenshot](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/rehearsal/2020-07-08_demo-dryrun.png)
 
 
