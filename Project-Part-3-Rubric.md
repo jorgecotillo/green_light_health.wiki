@@ -49,9 +49,9 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 > You have conducted multiple Daily Scrums. You have evidence of at least one daily scrum documented in your README. (5pt)
 
-**Evidence:** [Screenshots of team in scrum on July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/scrum/2020-07-07%2016_08_42-.png)
+**Evidence:** [Screenshot of team in scrum on July 7](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/scrum/2020-07-07%2016_08_42-.png)
 
-**Evidence:** [Screenshots of team in scrum on July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/scrum/2020-07-08_scrum1.png)
+**Evidence:** [Screenshot of team in scrum on July 8](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-8-2020/scrum/2020-07-08_scrum1.png)
 
 ---
 
@@ -110,9 +110,9 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 	- Next 24 Hours: 
 	- Impediments: 
 - Sam
-	- Last 24 Hours: 
-	- Next 24 Hours: 
-	- Impediments: 
+	- Last 24 Hours: mobbed with team, updated wiki rubric
+	- Next 24 Hours: rehears Sprint Review, updated wiki, do Sprint Review in-class
+	- Impediments: none
 ---
 > Update your sprint backlog task board and burndown chart. Make sure the URLs or images are available in your GitHub repo's README. (2pt)
 
