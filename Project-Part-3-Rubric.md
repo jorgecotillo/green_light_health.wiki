@@ -146,6 +146,9 @@ We continued using our [Kanban](https://github.com/jorgecotillo/green_light_heal
 
 **Note:** There are 20+ unit tests in the code base, including a BDD-style test. See our [automated tests](https://github.com/jorgecotillo/green_light_health/tree/master/src/GreenLightHealth.AutomatedUITests) and [unit tests](https://github.com/jorgecotillo/green_light_health/tree/master/src/GreenLightHealth.Tests).
 
+*The team participated in a BDD exercise at the beginning of the sprint.*
+![](https://github.com/jorgecotillo/green_light_health/blob/master/img/july-6-2020/sprint-planning/2020-07-06%2016_33_00-.png)
+
 ---
 
 > You have a Continuous Integration system running. The CI system automatically builds your code every time you merge to master. The CI system executes your tests every time it builds the code. You have provided evidence that your CI system exists and behaves properly. (5pt)
