@@ -161,7 +161,7 @@ Here is the updated forecast/burndown in the middle of the sprint:
 
 **Evidence:** [Screenshot of test passing! Yay!](https://raw.githubusercontent.com/jorgecotillo/green_light_health/master/img/july-7-2020/pair-and-mob-programming/2020-07-07%2017_51_26-.png)
 
-**Note:** There are 20+ unit tests in the code base, including a BDD-style test. See our [automated tests](https://github.com/jorgecotillo/green_light_health/tree/master/src/GreenLightHealth.AutomatedUITests) and [unit tests](https://github.com/jorgecotillo/green_light_health/tree/master/src/GreenLightHealth.Tests).
+**Note:** There are 50+ unit tests and 20+ BDD-style acceptance tests in the code base. See our [automated tests](https://github.com/jorgecotillo/green_light_health/tree/master/src/GreenLightHealth.AutomatedUITests) and [unit tests](https://github.com/jorgecotillo/green_light_health/tree/master/src/GreenLightHealth.Tests).
 
 *The team participated in a BDD exercise at the beginning of the sprint.*
 ![](https://github.com/jorgecotillo/green_light_health/blob/master/img/july-6-2020/sprint-planning/2020-07-06%2016_33_00-.png)
